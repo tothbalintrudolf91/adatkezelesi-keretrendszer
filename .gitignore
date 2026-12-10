@@ -1,0 +1,20 @@
+# Titkok és helyi konfiguráció
+.env
+.env.*
+*.key
+*.pem
+*.dss
+secrets.*
+
+# OS / szerkesztő
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Ideiglenes
+*.log
+*.tmp
+tmp/

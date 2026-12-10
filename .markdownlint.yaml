@@ -1,0 +1,4 @@
+default: true
+MD013: false   # sorhossz: táblázatok miatt kikapcsolva
+MD033: false   # inline HTML engedélyezve
+MD041: true    # első sor legyen H1
