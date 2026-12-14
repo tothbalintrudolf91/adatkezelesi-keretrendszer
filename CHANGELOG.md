@@ -10,3 +10,4 @@ a verziózás [szemantikus](https://semver.org/lang/hu/).
 - Repóváz: arc42 terv, ADR-ek, RFC 2119 szabályzatok, Diátaxis dokumentáció.
 - A két kiinduló brief (DSM beállítási térkép, megőrzési brief) szétbontva, magyarul.
 - Első változási lista Zsoltnak / az IT-szolgáltatónak.
+- v0.1 felülvizsgálat: Gemini-audit értékelése, saját megállapítások, DS920+ helyesbítés következményei.

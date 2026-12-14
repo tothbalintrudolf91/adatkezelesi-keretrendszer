@@ -57,3 +57,7 @@
 
 - [Változási lista (Zsoltnak / IT-nak)](valtozasok/valtozasi-lista.md)
 - [Nyitott kérdések (interjú-napló)](nyitott-kerdesek.md)
+
+## 9. Felülvizsgálatok
+
+- [2026-12-14 – v0.1 felülvizsgálat (Gemini-audit + saját)](felulvizsgalatok/2026-12-14-v0.1-felulvizsgalat.md)
