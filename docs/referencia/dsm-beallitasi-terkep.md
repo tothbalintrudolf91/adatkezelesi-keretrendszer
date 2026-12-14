@@ -33,7 +33,7 @@ nyers anyag → HDD-kötet, aktív projekt és proxy → SSD-kötet.
 
 | Beállítás | Ajánlás | Indok | Jelenlegi |
 |---|---|---|---|
-| RAM | Bővítés **16 GB** ECC-re | Az SSD cache metaadata RAM-ot használ; több fájlgyorsítótár | |
+| RAM | Bővítés **8 GB**-ra (hivatalos maximum), Synology-modullal | Az SSD cache metaadata RAM-ot használ; több fájlgyorsítótár. Nem Synology-modulnál a Synology nem ad teljes garanciát / támogatást | |
 | HDD hibernálás | **Ki** (vagy csak több óra után) | Ébredéskor a Resolve megakad | |
 | Energiaütemezés | Nincs (mindig be) | | |
 | Újraindulás áramszünet után | Be | | |
