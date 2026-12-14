@@ -16,3 +16,4 @@ Elfogadott ADR szövegét nem írjuk át – új ADR váltja fel.
 | [0007](0007-snapshotok.md) | Snapshotok és megváltoztathatatlan snapshot | Javasolt | 2026-12-10 |
 | [0008](0008-ssd-cache-csak-olvasas.md) | Egyetlen NVMe: csak olvasási cache a HDD köteten | Javasolt | 2026-12-10 |
 | [0009](0009-nyers-felvetel-offsite.md) | Nyers felvétel offsite másolata | Javasolt (nyitott) | 2026-12-10 |
+| [0010](0010-proxyalapu-vagas.md) | Proxyalapú vágás (1GbE miatt) | Elfogadott | 2026-12-14 |

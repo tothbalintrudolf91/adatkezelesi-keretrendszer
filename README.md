@@ -6,7 +6,7 @@ Ez a repó a videóprodukciós munka adatkezelési keretrendszerét tartalmazza:
 (felvételtől a törlésig), **biztonságát** (mentés, integritás, hozzáférés) és a hozzájuk tartozó
 **protokollokat** (szabályzatok, eljárások, változáskezelés).
 
-A keretrendszer egyetlen Synology DS925+ NAS-ra, az editáló Mac-hez kötött külső meghajtókra és
+A keretrendszer egyetlen Synology DS920+ NAS-ra, az editáló Mac-hez kötött külső meghajtókra és
 egy Google Drive offsite másolatra épül.
 
 ## Hogyan épül fel a dokumentáció

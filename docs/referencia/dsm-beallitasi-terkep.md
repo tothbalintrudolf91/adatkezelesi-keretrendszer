@@ -1,4 +1,4 @@
-# DSM beállítási térkép – Synology DS925+
+# DSM beállítási térkép – Synology DS920+
 
 > **Diátaxis: referencia.** Ajánlott értékek a mi felhasználási esetünkre, a Synology dokumentációja alapján, a szerver érintése nélkül.
 > A **Jelenlegi** oszlopot az tölti ki, aki hozzáfér a NAS-hoz. Eltérés esetén új sor a [változási listán](../valtozasok/valtozasi-lista.md).
@@ -10,13 +10,13 @@ nyers anyag → HDD-kötet, aktív projekt és proxy → SSD-kötet.
 
 ## 0. Hardver (Synology adatlap)
 
-| Elem | DS925+ | Megjegyzés |
+| Elem | DS920+ | Megjegyzés |
 |---|---|---|
-| CPU | AMD Ryzen V1500B, 4 mag / 8 szál | Nincs hardveres videó-transzkódolás; SMB-kiszolgálásnál mindegy |
-| RAM | 4 GB DDR4 ECC, max. 32 GB (2 × 16 GB) | Bővítés ajánlott (§2) |
-| Meghajtóhelyek | 4 × 3,5"/2,5" SATA (+5 DX525-tel) | Jelenleg 2 × HDD (RAID 1, 4 TB) + 2 × SSD (RAID 1, 2 TB) |
+| CPU | Intel Celeron J4125, 4 mag / 4 szál | SMB-kiszolgálásnál elegendő |
+| RAM | 4 GB DDR4 non-ECC, 1 bővítőhely, max. 8 GB (4 + 4) | Bővítés ajánlott (§2) |
+| Meghajtóhelyek | 4 × 3,5"/2,5" SATA (+5 DX517-tel, eSATA) | Jelenleg 2 × HDD (RAID 1, 4 TB) + 2 × SSD (RAID 1, 2 TB) |
 | M.2 | 2 × M.2 2280 NVMe | Jelenleg 1 × 1 TB cache; kompatibilitási lista szükséges |
-| Hálózat | 2 × 2,5GbE RJ-45 | Gyakorlatban ~280 MB/s portonként – ez a valódi korlát |
+| Hálózat | 2 × 1GbE RJ-45 (Link Aggregation / failover) | Gyakorlatban ~110 MB/s portonként – ez a valódi korlát ([ADR-0010](../adr/0010-proxyalapu-vagas.md)) |
 | USB | 2 × USB 3.2 Gen 1, 1 × USB-C (csak bővítő) | |
 | Max. kötetméret | 108 TB (32 GB RAM-mal 200 TB) | Nem korlát |
 
@@ -104,7 +104,7 @@ Mac-oldali lépések: [Mac-beállítások](mac-beallitasok.md).
 | LAN 1 / LAN 2 | Egy port a Mac-nek, egy az irodának – **vagy** mindkettő Multichannelre | | |
 | Link Aggregation | **Nem** egy vágónál (egy kliensnél nem gyorsít); kizárja a Multichannelt | | |
 | Jumbo frame (MTU 9000) | Csak ha az útvonal minden eleme támogatja; különben 1500 **(teszt)** | Eltérő MTU akadást okoz | |
-| Switch | 2,5GbE vagy 10GbE | 1GbE (~110 MB/s) kevés | |
+| Switch | Legalább 1GbE; gyorsabb switch a NAS 1GbE portjai miatt nem gyorsít | | |
 | DNS / átjáró | Rögzített, helyes értékek | | |
 
 ## 7. Snapshotok – *Snapshot Replication*
@@ -140,7 +140,7 @@ Lásd [BIZ szabályzat](../szabalyzatok/hozzaferes-es-biztonsag.md). Kiegészít
 
 ## 10. Értesítések és felügyelet
 
-Lásd [INT-05](../szabalyzatok/integritas-es-felugyelet.md). Erőforrásfigyelő vágás közben: ~280 MB/s hálózat = hálózati korlát; magas lemezkihasználtság = lemezkorlát.
+Lásd [INT-05](../szabalyzatok/integritas-es-felugyelet.md). Erőforrásfigyelő vágás közben: ~110 MB/s hálózat = hálózati korlát; magas lemezkihasználtság = lemezkorlát.
 
 ## 11. Kikapcsolandó szolgáltatások a média-megosztásokon
 
@@ -161,7 +161,7 @@ Lásd [INT-05](../szabalyzatok/integritas-es-felugyelet.md). Erőforrásfigyelő
 
 ## Források
 
-- [DS925+ adatlap és összehasonlítás](https://www.synology.com/en-us/products/compare/DS425%2B/DS925%2B)
+- [DS920+ adatlap](https://www.synology.com/en-uk/store/Refurbished%20DS920+)
 - [DSM 7.4 – Fájlszolgáltatások és protokollok](https://www.synology.com/en-us/dsm/7.4/software_spec/file_services_protocols)
 - [DSM 7.3 sajtóközlemény](https://www.synology.com/en-us/company/news/article/dsm73) · [DSM 7.4 sajtóközlemény](https://www.synology.com/en-us/company/news/article/dsm74)
 - [Synology: SSD cache megfontolások](https://kb.synology.com/en-global/DSM/tutorial/What_are_Some_Considerations_for_Creating_SSD_Cache)
